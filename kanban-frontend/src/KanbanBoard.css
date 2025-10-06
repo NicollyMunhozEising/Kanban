@@ -1,0 +1,135 @@
+/* KanbanBoard.css */
+
+/* Container principal */
+.kanban-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  padding-bottom: 3em;
+}
+
+/* Título do board */
+.board-title h1 {
+  font-weight: 700;
+  color: #333;
+}
+
+/* Container flex para colunas */
+.columns {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+/* Estilo de cada coluna */
+.column {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cartão de coluna */
+.column-card {
+  margin-bottom: 1.5em;
+}
+
+/* Cabeçalho da coluna */
+.column-header {
+  font-weight: 600;
+}
+
+/* Lista de cards dentro da coluna */
+.card-list {
+  background: #fafafa;
+  border-radius: 0 0 6px 6px;
+}
+
+/* Card isolado */
+.card-item:hover {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* Inputs e textareas do formulário */
+.ui.form input,
+.ui.form textarea {
+  border-radius: 4px !important;
+}
+
+/* Container de autenticação */
+.auth-container {
+  background: #f9f9f9;
+  padding: 2em;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.1);
+}
+
+/* Transição fade-in (escopo geral) */
+.fade-in-enter-active,
+.fade-in-leave-active {
+  transition: opacity 0.5s ease;
+}
+.fade-in-enter,
+.fade-in-leave-to {
+  opacity: 0;
+}
+
+/* Transição fade-in (autenticação específico) */
+.fade-in-enter-active,
+.fade-in-leave-active {
+  transition: opacity 0.3s ease;
+}
+.fade-in-enter-from,
+.fade-in-leave-to {
+  opacity: 0;
+}
+
+/* Transição de colunas */
+.column-fade-enter-active,
+.column-fade-leave-active {
+  transition: all 0.4s ease;
+}
+.column-fade-enter-from,
+.column-fade-leave-to {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+/* Transição de formulário de card */
+.form-fade-enter-active,
+.form-fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+.form-fade-enter,
+.form-fade-leave-to {
+  opacity: 0;
+}
+
+/* Transição da lista de cards */
+.card-list-enter-active,
+.card-list-leave-active {
+  transition: all 0.3s ease;
+}
+.card-list-enter-from,
+.card-list-leave-to {
+  opacity: 0;
+  transform: translateY(5px);
+}
+
+.card-item .content {
+  text-align: left !important;
+  padding:  5px!important;
+}
+
+/* Responsividade para telas pequenas */
+@media (max-width: 768px) {
+  .columns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
